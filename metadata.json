@@ -1,0 +1,8 @@
+{
+  "name": "FreedomFlow AI",
+  "description": "AI-powered bail compliance and post-bail release monitoring prototype for tracking bail order requirements, surety verification, and release delays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
